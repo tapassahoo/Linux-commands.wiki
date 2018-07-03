@@ -1,3 +1,5 @@
 Welcome to the Linux-commands wiki!
 
-1. VIM commands: http://vim.wikia.com/wiki/Moving_around
+A. Essential VIM commands: 
+1. http://vim.wikia.com/wiki/Moving_around
+2. https://www.catswhocode.com/blog/130-essential-vim-commands
