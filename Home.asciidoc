@@ -3,3 +3,6 @@ Welcome to the Linux-commands wiki!
 A. Essential VIM commands: 
 1. http://vim.wikia.com/wiki/Moving_around
 2. https://www.catswhocode.com/blog/130-essential-vim-commands
+3. https://stackoverflow.com/questions/4620672/copy-and-paste-content-from-one-file-to-another-file-in-vi It is for copy and paste.
+
+B. Git commands:
