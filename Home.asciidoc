@@ -9,4 +9,4 @@ A. Essential VIM commands:
 
 4. 6 rsync Examples to Exclude Multiple Files and Directories using exclude-from https://www.thegeekstuff.com/2011/01/rsync-exclude-files-and-folders/?utm_source=feedburner
 
-B. Git commands:
+5. Linux diff command - https://www.computerhope.com/unix/udiff.htm
