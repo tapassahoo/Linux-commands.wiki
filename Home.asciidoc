@@ -12,7 +12,10 @@ A. Essential VIM commands:
 5. Linux diff command - https://www.computerhope.com/unix/udiff.htm
 
 6. 3 Ways to Delete All Files in a Directory Except One or Few Files with Extensions - 
-https://www.tecmint.com/delete-all-files-in-directory-except-one-few-file-extensions/ 
+https://www.tecmint.com/delete-all-files-in-directory-except-one-few-file-extensions/
 
 7. How to Use Rsync to Sync New or Changed/Modified Files in Linux 
 https://www.tecmint.com/sync-new-changed-modified-files-rsync-linux/
+
+8. Rsync (Remote Sync): 10 Practical Examples of Rsync Command in Linux
+https://www.tecmint.com/rsync-local-remote-file-synchronization-commands/
