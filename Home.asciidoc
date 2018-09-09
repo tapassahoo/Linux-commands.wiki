@@ -19,3 +19,6 @@ https://www.tecmint.com/sync-new-changed-modified-files-rsync-linux/
 
 8. Rsync (Remote Sync): 10 Practical Examples of Rsync Command in Linux
 https://www.tecmint.com/rsync-local-remote-file-synchronization-commands/
+
+9. User’s Tour of the Module Command - 
+https://lmod.readthedocs.io/en/latest/010_user.html
