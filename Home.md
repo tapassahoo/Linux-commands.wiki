@@ -22,3 +22,9 @@ https://www.tecmint.com/rsync-local-remote-file-synchronization-commands/
 
 9. User’s Tour of the Module Command - 
 https://lmod.readthedocs.io/en/latest/010_user.html
+
+10. Gnuplot tutorial http://lowrank.net/gnuplot/datafile2-e.html
+
+11. Gnuplot fit 
+
+`gnuplot> f(x)=a+b*x*x; a=-6600.0; b=200000.0;fit f(x) '< tail -16 /home/tapas/ResultsOfPIGS/PIGS-RotDOFs-Rpt5.8Angstrom-Energy-vs-tau-fixed-beta0.05Kinv-Blocks20000-Passes100-System11-p-H2O-preskip0-postskip0.txt' u 2:6:10 yerrors via a,b;set xrange [0:];plot f(x), '< tail -16 /home/tapas/ResultsOfPIGS/PIGS-RotDOFs-Rpt5.8Angstrom-Energy-vs-tau-fixed-beta0.05Kinv-Blocks20000-Passes100-System11-p-H2O-preskip0-postskip0.txt' u 2:6 w l,'' u 2:6:10 w yerr`
