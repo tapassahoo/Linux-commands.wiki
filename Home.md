@@ -30,3 +30,7 @@ https://lmod.readthedocs.io/en/latest/010_user.html
 `gnuplot> f(x)=a+b*x*x; a=-6600.0; b=200000.0;fit f(x) '< tail -16 /home/tapas/ResultsOfPIGS/PIGS-RotDOFs-Rpt5.8Angstrom-Energy-vs-tau-fixed-beta0.05Kinv-Blocks20000-Passes100-System11-p-H2O-preskip0-postskip0.txt' u 2:6:10 yerrors via a,b;set xrange [0:];plot f(x), '< tail -16 /home/tapas/ResultsOfPIGS/PIGS-RotDOFs-Rpt5.8Angstrom-Energy-vs-tau-fixed-beta0.05Kinv-Blocks20000-Passes100-System11-p-H2O-preskip0-postskip0.txt' u 2:6 w l,'' u 2:6:10 w yerr`
 
 12. Git error - Fatal: remote origin already exists https://www.datree.io/resources/git-error-fatal-remote-origin-already-exists
+
+13. Tutorial of Makefile:
+https://www3.ntu.edu.sg/home/ehchua/programming/cpp/gcc_make.html
+https://stackoverflow.com/questions/30191321/how-to-link-multiple-so-files-in-a-c-makefile
