@@ -34,3 +34,7 @@ https://lmod.readthedocs.io/en/latest/010_user.html
 13. Tutorial of Makefile:
 https://www3.ntu.edu.sg/home/ehchua/programming/cpp/gcc_make.html
 https://stackoverflow.com/questions/30191321/how-to-link-multiple-so-files-in-a-c-makefile
+
+## VIM key mappings
+
+- [x] [https://learnvimscriptthehardway.stevelosh.com/chapters/16.html#normal](https://learnvimscriptthehardway.stevelosh.com/chapters/16.html#normal)
